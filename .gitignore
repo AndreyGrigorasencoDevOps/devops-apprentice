@@ -1,0 +1,8 @@
+# Keep only the project folder structure for now.
+*
+!/.gitignore
+!/DevOpsCulture&Methodologies/
+!/DevOpsCulture&Methodologies/Context/
+!/DevOpsCulture&Methodologies/Context/.gitkeep
+!/DevOpsCulture&Methodologies/docs/
+!/DevOpsCulture&Methodologies/docs/.gitkeep
